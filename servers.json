@@ -1,0 +1,20 @@
+{
+  "servers": [
+    {
+      "name": "postgres",
+      "enabled": true,
+      "command": "uv",
+      "args": ["run", "--directory", "../postgres-mcp", "server.py"],
+      "env": ["DATABASE_URL"],
+      "optional_env": ["PG_MCP_MAX_ROWS", "PG_MCP_TIMEOUT_MS"]
+    },
+    {
+      "name": "github",
+      "enabled": true,
+      "command": "uv",
+      "args": ["run", "--directory", "../github-mcp", "server.py"],
+      "env": ["GITHUB_TOKEN"],
+      "optional_env": ["GITHUB_REPO"]
+    }
+  ]
+}
