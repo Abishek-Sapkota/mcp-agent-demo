@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 report*.md
+.pytest_cache/
+.coverage
+.env
+.env.*
+!.env.example
